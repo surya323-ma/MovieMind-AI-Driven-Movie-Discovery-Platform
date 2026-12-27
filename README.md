@@ -6,6 +6,8 @@ The platform integrates real-time movie data from the TMDB API, allowing users t
 
 MovieMind demonstrates the practical application of machine learning, API integration, and full-stack development, making it suitable for academic projects, portfolios, and real-world deployment.
 
+## [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/surya323-ma/moviemind-ai-driven-movie-discovery-platform?utm_source=readme&utm_medium=badge)
+
 # 🚀 Live Demo
  (Streamlit):
 👉 https://moviemind0.streamlit.app
